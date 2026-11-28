@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
   "buildCommand": "prisma generate && next build",
-  "devCommand": "next dev",
+  "devCommand": "npm run dev",
   "installCommand": "npm install",
   "regions": ["iad1"],
   "functions": {
@@ -19,17 +19,5 @@
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
       ]
     }
-  ],
-  "env": {
-    "DEMO_MODE": "true",
-    "NEXT_PUBLIC_DEMO_MODE": "true",
-    "NEXTAUTH_URL": "https://canteen.palmychemist.nz",
-    "NEXTAUTH_SECRET": "canteen-nextauth-secret-generated-2026",
-    "DATABASE_URL": "file:./dev.db",
-    "EMAIL_SERVER_HOST": "smtp.example.com",
-    "EMAIL_SERVER_PORT": "587",
-    "EMAIL_SERVER_USER": "demo@example.com",
-    "EMAIL_SERVER_PASSWORD": "demo-password",
-    "EMAIL_FROM": "demo@canteen.palmychemist.nz"
-  }
+  ]
 }
