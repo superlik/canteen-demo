@@ -1,6 +1,7 @@
 import { getServerSession } from "next-auth"
 import { authOptions } from "@/lib/auth"
 import { redirect } from "next/navigation"
+import { CartProvider } from "@/components/layout/CartProvider"
 
 interface SessionUser {
   id: string
@@ -30,5 +31,9 @@ export default async function ParentLayout({
     redirect("/staff/dashboard")
   }
 
-  return <>{children}</>
+  return (
+    <CartProvider>
+      {children}
+    </CartProvider>
+  )
 }
